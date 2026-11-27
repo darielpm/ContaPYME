@@ -1,0 +1,6 @@
+{
+  "name": "ContaPyME",
+  "description": "Contabilidad de ventas en tiempo real para MiPyMEs con escáner de códigos de barra, reportes diarios, semanales, mensuales e impresión de comprobantes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
